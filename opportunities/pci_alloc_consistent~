@@ -1,0 +1,9 @@
+/root/newlinux/drivers/parisc/ccio-dma.c
+
+pci_alloc_consistent and pci_free_consistent was removed in this commit:
+
+commit 7968778914e53788a01c2dee2692cab157de9ac0
+Author: Christophe JAILLET <christophe.jaillet@wanadoo.fr>
+Date:   Wed Mar 9 20:50:39 2022 +0100
+
+ccio_alloc_consistent has never existed

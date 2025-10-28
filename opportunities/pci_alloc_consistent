@@ -1,0 +1,27 @@
+/root/newlinux/drivers/parisc/ccio-dma.c
+
+pci_alloc_consistent, pci_free_consistent, pci_map_sg, and pci_unmap_sg were
+removed in this commit:
+
+commit 7968778914e53788a01c2dee2692cab157de9ac0
+Author: Christophe JAILLET <christophe.jaillet@wanadoo.fr>
+Date:   Wed Mar 9 20:50:39 2022 +0100
+
+ccio_alloc_consistent has never existed
+From the comments, it looks like it is ccio_alloc
+
+There are also strings that refer to pci_unmap_single, pci_map_sg, and
+pci_unmap_sg, all of which were removed in
+7968778914e53788a01c2dee2692cab157de9ac0.
+
+All of these pci functions are just replaced by functions with dma
+replacing pci.
+
+-----------------
+
+Note that there are more references to pci_alloc_consistent in
+arch/alpha/kernel/pci_iommu.c
+arch/powerpc/platforms/pseries/iommu.c
+arch/sparc/kernel/ioport.c
+drivers/misc/genwqe/card_utils.c
+drivers/net/wan/wanxl.c
