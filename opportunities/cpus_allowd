@@ -1,0 +1,4 @@
+cpus_allowd is referenced in kernel/cgroup/cpuset.c
+
+It seems to be a simple spelling mistake; it should be cpus_allowed, which
+is used elsewhere in the same file.
