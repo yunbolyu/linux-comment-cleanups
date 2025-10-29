@@ -1,0 +1,4 @@
+nr_pages_mapped is referenced twice in mm/internal.h
+
+It appears that this is the name of a field in a structure, and the name
+should be _nr_pages_mapped.
