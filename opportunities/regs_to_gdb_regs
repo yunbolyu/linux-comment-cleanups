@@ -1,0 +1,3 @@
+This appears in arch/loongarch/kernel/kgdb.c and arch/mips/kernel/kgdb.c
+
+It seems likely that it refers to pt_regs_to_gdb_regs.
