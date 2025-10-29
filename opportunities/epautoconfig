@@ -1,0 +1,35 @@
+/root/newlinux/drivers/usb/gadget/udc/fsl_udc_core.c:2342.1
+/* for ep0: maxP defined in desc
+         * for other eps, maxP is set by epautoconfig() called by gadget layer
+         */
+can't find function epautoconfig, originated in 60a28c63712f1 not found there
+
+
+/root/newlinux/drivers/usb/chipidea/udc.c:2053.3
+/*
+                         * for ep0: maxP defined in desc, for other
+                         * eps, maxP is set by epautoconfig() called
+                         * by gadget layer
+                         */
+can't find function epautoconfig, originated in a7e3f1410855d not found there
+
+The function epautoconfig has never existed.
+
+Two other files refer to ep_autoconfig:
+
+drivers/usb/gadget/udc/fsl_qe_udc.c
+drivers/usb/gadget/udc/fsl_udc_core.c
+
+It appears that the real function name is usb_ep_autoconfig
+
+But there is another related function named usb_ep_autoconfig_ss, so it may
+be necessary to check which one is being used.
+
+usb_ep_autoconfig_ss was introduced in this commit:
+
+commit a59d6b91cbca52235e3ed9f7f9e34c4f2f3e1996
+Author: Tatyana Brokhman <tlinder@codeaurora.org>
+Date:   Tue Jun 28 16:33:53 2011 +0300
+
+usb_ep_autoconfig exists since the beginning of time.
+
