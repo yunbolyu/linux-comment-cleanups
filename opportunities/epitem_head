@@ -1,0 +1,4 @@
+epitem_head is mentioned in fs/eventpoll.c
+
+The code below, in the function reverse_path_check, shows that this should
+be epitems_head.
