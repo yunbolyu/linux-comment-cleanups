@@ -1,0 +1,3 @@
+fs/eventpoll.c refers to ep_remove
+
+The code just below suggests that this should eb __ep_remove.
