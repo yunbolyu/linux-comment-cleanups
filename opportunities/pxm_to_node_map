@@ -1,0 +1,2 @@
+In drivers/acpi/numa/srat.c, pxm_to_node_map is indicated with () to be a
+function call, but actually it is an array.
