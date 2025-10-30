@@ -1,0 +1,14 @@
+mm/balloon_compaction.c refers to move_to_new_page.
+
+The name of this function was changed to move_to_new_folio (entailing some
+changes in the function body) in the following commit:
+
+commit e7e3ffeb274f1ff5bc68bb9135128e1ba14a7d53
+Author: Matthew Wilcox (Oracle) <willy@infradead.org>
+Date:   Thu May 12 20:23:05 2022 -0700
+
+The comment was added in:
+
+commit 18468d93e53b037e1a04ec58398eab763d054064
+Author: Rafael Aquini <aquini@redhat.com>
+Date:   Tue Dec 11 16:02:38 2012 -0800
