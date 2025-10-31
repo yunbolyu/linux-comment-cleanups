@@ -1,0 +1,3 @@
+sof_ipc4_multi_pipeline_data is mentioned in sound/soc/sof/ipc4-topology.h
+
+It should be ipc4_pipeline_set_state_data, as defined below.
