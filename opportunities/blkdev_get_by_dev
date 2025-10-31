@@ -1,0 +1,34 @@
+blkdev_get_by_dev is mentioned in block/genhd.c and fs/super.c.  The
+function was removed in, as the function was no longer used:
+
+commit cd34758c5238ae6976b10fe15bba7031b409c969
+Author: Jan Kara <jack@suse.cz>
+Date:   Wed Nov 1 18:43:07 2023 +0100
+
+The new name at the time was bdev_open_by_dev.
+
+Fir fs/super.c:
+
+commit f4a48bc36cdfae7c603e8e3f2a51e2a283f3f365
+Author: Jan Kara <jack@suse.cz>
+Date:   Wed Sep 27 11:34:25 2023 +0200
+
+For block/genhd.c:
+
+commit acb083b55597872dcaebe9e0352da7fdf1684def
+Author: Jan Kara <jack@suse.cz>
+Date:   Wed Sep 27 11:34:09 2023 +0200
+
+The name of the function was then changed again to bdev_file_open_by_dev.
+
+For fs/super.c
+
+commit f3a608827d1f8de0dd12813e8d9c6803fe64e119
+Author: Christian Brauner <brauner@kernel.org>
+Date:   Thu Feb 8 18:47:35 2024 +0100
+
+For block/genhd.c:
+
+commit 190f676afa00d07082db170400aaa2cd4de0933f
+Author: Christian Brauner <brauner@kernel.org>
+Date:   Tue Jan 23 14:26:20 2024 +0100
