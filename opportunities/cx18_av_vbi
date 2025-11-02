@@ -1,0 +1,41 @@
+In commit c1994084d6ad7:
+
+There are three references in the file
+drivers/media/video/cx18/cx18-ioctl.c. The references are followed by code
+that calls cx18_av_cmd.  The command arguments are:
+
+VIDIOC_G_FMT
+VIDIOC_S_FMT (twice)
+
+The function cx18_av_cmd is in the file drivers/media/video/cx18/cx18-av-core.c
+
+These trigger calls to, respectively, get_v4lfmt and set_v4lfmt.
+
+The former does call cx18_av_vbi on valid input.
+The latter calls cx18_av_vbi on two out of three possible valid inputs..
+
+
+
+In the current version of Linux the references are in the file
+drivers/media/pci/cx18/cx18-ioctl.c and are followed by calls to
+v4l2_subdev_call.  The arguments seem to be:
+
+g_sliced_fmt
+s_raw_fmt
+s_sliced_fmt
+
+v4l2_subdev_call is defined as a macro in include/media/v4l2-subdev.h.
+
+The above three names are the names of the fields of some structure.  For
+the cx18 driver, these fields are defined in
+drivers/media/pci/cx18/cx18-av-core.c in the structure:
+
+static const struct v4l2_subdev_vbi_ops cx18_av_vbi_ops = {
+	.decode_vbi_line = cx18_av_decode_vbi_line,
+        .g_sliced_fmt = cx18_av_g_sliced_fmt,
+        .s_sliced_fmt = cx18_av_s_sliced_fmt,
+	.s_raw_fmt = cx18_av_s_raw_fmt,
+};
+
+These functions are defined in drivers/media/pci/cx18/cx18-av-vbi.c.
+It's not clear that the comment is still even relevant.
