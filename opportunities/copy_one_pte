@@ -1,0 +1,7 @@
+arch/sparc/include/asm/pgtable_32.h refers to copy_ont_pte.
+
+Ending in 79a1971c5f14ea3a6e2b0c4caf73a1760db7cab8, copy_one_pte was split
+into two versions: copy_present_pte and copy_nonpresent_pte.
+
+It is not really clear whih one should be referred to.  That would depend
+on the call site of the containing function pte_pfn.
