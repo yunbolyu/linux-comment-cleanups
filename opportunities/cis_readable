@@ -1,0 +1,18 @@
+In 9fea84f46a821aa1ff2d034ffda8ad33bff48015 cis_readable was defined as a
+function in drivers/pcmcia/rsrc_nonstatic.c and was called in the same
+file.
+
+       /* cis_readable wants to map 2x map_size */
+        if (step < 2 * s->map_size)
+                step = 2 * s->map_size;
+	for (i = j = base; i < base+num; i = j + step) {
+                if (!fail) {
+                        for (j = i; j < base+num; j += step) {
+                                if (cis_readable(s, j, step))
+                                        break;
+
+The cis_readable test was later turned into the following test in
+3f32b3c093eddc03ed477ae0d7a6938db6b94a05, in the same file, leaving the
+comment unchanged.
+
+if (!do_validate_mem(s, j, step, validate))
