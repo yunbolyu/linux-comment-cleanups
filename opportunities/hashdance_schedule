@@ -1,0 +1,6 @@
+In the commit b334b924c9b709bc969644fb5c406f5c9d01dceb, the function
+inet_twsk_hashdance is renamed as inet_twsk_hashdance_schedule.
+
+In the same commit, a comment is added in net/ipv4/inet_timewait_sock.c
+that mentions twice hashdance_schedule.  It seems that these references
+should be to inet_twsk_hashdance_schedule.
