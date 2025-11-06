@@ -1,0 +1,17 @@
+The function is mentioned in a comment in
+drivers/infiniband/hw/mlx5/mlx5_ib.h.
+
+mlx5_ib_get_netdev was replaced by ib_device_get_netdev in 8d159eb2117b2.
+The function ib_device_get_netdev was not introduced in that commit.
+Rather that commit made it possible to call a more generic function for
+this specific driver.
+
+The reference in drivers/infiniband/hw/mlx5/mlx5_ib.h is:
+
+        /* Protect mlx5_ib_get_netdev from invoking dev_hold() with a NULL
+         * netdev pointer
+         */
+
+Before 8d159eb2117b2 this was just above the declaration of a lock.  But
+that commit also removed the lock.  So it would seem that the comment
+should have just been removed as well.
