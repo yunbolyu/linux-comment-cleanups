@@ -1,10 +1,12 @@
-# Linux Kernel Comment Cleanups
+# Fixing Outdated Comments in the Linux Kernel
 This repository collects patches that fix outdated comments in the Linux kernel.
 
 The accepted patches are collected from [net-next](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/).
 
 
 # Accepted Patches
+
+## Patches wrote by Julia Lawall
 1. [strparser: fix typo in comment (merged into net-next branch on Oct 24, 2025.)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=d0d2203b9ab7)
 
 2. [ALSA: mixart: adjust field name reference (merged into next branch on Dec 31, 2025.)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=537cd8fd3c58525ab407a3e80e170bc86a3e96ca)
@@ -43,6 +45,10 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 
 19. [btrfs: update outdated comment in __add_block_group_free_space() (merged into next branch on Feb 03, 2026.)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=d6f6109fe4b32878df8a5d4143a055ea680b1f84)
 
+## Patches wrote by Kexin Sun (Agent generated patches)
+1. net/ceph: update outdated comment (accepted Feb 24, 2026)
+2. mm/hugetlb_vmemmap: update outdated comment (accepted Feb 24, 2026)
+
 # Pending Patches
 
 The following patches have been submitted to the Linux community and are awaiting review:
@@ -53,9 +59,9 @@ The following patches have been submitted to the Linux community and are awaitin
 - bfq: update outdated comment (submitted Dec 31, 2025)
 
 ### Submitted by Yunbo Lyu
-- alpha/perf: Clean up stale comments referencing old hw_perf_* APIs (submitted Feb 14, 2026)
+- alpha/perf: Clean up stale comments referencing old hw_perf_* APIs (submitted Feb 24, 2026)
 
-### Submitted by Kexin Sun
+### Submitted by Kexin Sun （Agent generated patches）
 - net/ceph: update outdated comment (submitted Feb 24, 2026)
 - net/hsr: update outdated comment (submitted Feb 24, 2026)
 - mac80211: update outdated comment (submitted Feb 24, 2026)
