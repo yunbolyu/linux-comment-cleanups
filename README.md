@@ -43,3 +43,26 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 
 19. [btrfs: update outdated comment in __add_block_group_free_space() (merged into next branch on Feb 03, 2026.)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=d6f6109fe4b32878df8a5d4143a055ea680b1f84)
 
+# Pending Patches
+
+The following patches have been submitted to the Linux community and are awaiting review:
+
+### Submitted by Julia Lawall
+- drm/amdkfd: update outdated comment (submitted Dec 30, 2025)
+- drm/amdgpu: adjust variable and function name references (submitted Dec 30, 2025)
+- bfq: update outdated comment (submitted Dec 31, 2025)
+
+### Submitted by Yunbo Lyu
+- alpha/perf: Clean up stale comments referencing old hw_perf_* APIs (submitted Feb 14, 2026)
+
+### Submitted by Kexin Sun
+- net/ceph: update outdated comment (submitted Feb 24, 2026)
+- net/hsr: update outdated comment (submitted Feb 24, 2026)
+- mac80211: update outdated comment (submitted Feb 24, 2026)
+- rds: update outdated comment (submitted Feb 24, 2026)
+- mm/hugetlb_vmemmap: update outdated comment (submitted Feb 24, 2026)
+- xfrm: update outdated comment (submitted Feb 24, 2026)
+- x86/irq: update outdated comment (submitted Feb 24, 2026)
+- x86/microcode/amd: update outdated comment (submitted Feb 24, 2026)
+- x86/xen: update outdated comment (submitted Feb 24, 2026)
+- KVM: MIPS/LoongArch: Fix typo in pfn_to_pfn_prot comments (submitted Feb 24, 2026)
