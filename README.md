@@ -30,6 +30,7 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 ## Patches wrote by Kexin Sun (Agent generated patches)
 1. net/ceph: update outdated comment (accepted Feb 24, 2026)
 2. mm/hugetlb_vmemmap: update outdated comment (accepted Feb 24, 2026)
+3. net/rds: update outdated comment in rds_send_xmit (accepted Feb 25, 2026)
 
 # Pending Patches
 
@@ -44,7 +45,6 @@ The following patches have been submitted to the Linux community and are awaitin
 - alpha/perf: Clean up stale comments referencing old hw_perf_* APIs (submitted Feb 24, 2026)
 
 ### Submitted by Kexin Sun (Agent generated patches)
-- net/hsr: update outdated comment (submitted Feb 24, 2026)
 - mac80211: update outdated comment (submitted Feb 24, 2026)
 - rds: update outdated comment (submitted Feb 24, 2026)
 - xfrm: update outdated comment (submitted Feb 24, 2026)
