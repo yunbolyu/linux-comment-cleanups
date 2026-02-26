@@ -30,7 +30,7 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 ## Patches wrote by Kexin Sun (Agent generated patches)
 1. net/ceph: update outdated comment (accepted Feb 24, 2026)
 2. mm/hugetlb_vmemmap: update outdated comment (accepted Feb 24, 2026)
-3. net/rds: update outdated comment in rds_send_xmit (accepted Feb 25, 2026)
+3. [rds: update outdated comment in rds_send_xmit (merged into net-next on Feb 25, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=51432958b565)
 
 # Pending Patches
 
@@ -46,7 +46,7 @@ The following patches have been submitted to the Linux community and are awaitin
 
 ### Submitted by Kexin Sun (Agent generated patches)
 - mac80211: update outdated comment (submitted Feb 24, 2026)
-- rds: update outdated comment (submitted Feb 24, 2026)
+- net/hsr: update outdated comment (submitted Feb 24, 2026)
 - xfrm: update outdated comment (submitted Feb 24, 2026)
 - x86/irq: update outdated comment (submitted Feb 24, 2026)
 - x86/microcode/amd: update outdated comment (submitted Feb 24, 2026)
