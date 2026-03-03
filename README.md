@@ -31,7 +31,9 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 1. net/ceph: update outdated comment (accepted Feb 24, 2026)
 2. mm/hugetlb_vmemmap: update outdated comment (accepted Feb 24, 2026)
 3. [rds: update outdated comment in rds_send_xmit (merged into next branch on Feb 25, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=51432958b565)
-4. [net/hsr: update outdated comment (merged into next branch on Feb 27, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=b99ccb37eda8) 
+4. [net/hsr: update outdated comment (merged into next branch on Feb 27, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=b99ccb37eda8)
+5. x86/xen: update outdated comment (accepted Mar 3, 2026)
+6. xfrm: update outdated comment (accepted Mar 2, 2026)
 
 # Pending Patches
 
@@ -47,8 +49,6 @@ The following patches have been submitted to the Linux community and are awaitin
 
 ### Submitted by Kexin Sun (Agent generated patches)
 - mac80211: update outdated comment (submitted Feb 24, 2026)
-- xfrm: update outdated comment (submitted Feb 24, 2026)
 - x86/irq: update outdated comment (submitted Feb 24, 2026)
 - x86/microcode/amd: update outdated comment (submitted Feb 24, 2026)
-- x86/xen: update outdated comment (submitted Feb 24, 2026)
 - KVM: MIPS/LoongArch: Fix typo in pfn_to_pfn_prot comments (submitted Feb 24, 2026)
