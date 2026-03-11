@@ -34,6 +34,7 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 4. [net/hsr: update outdated comment (merged into next branch on Feb 27, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=b99ccb37eda8)
 5. x86/xen: update outdated comment (accepted Mar 3, 2026)
 6. xfrm: update outdated comment (accepted Mar 2, 2026)
+7. [wifi: mac80211: update outdated comment (merged into next branch on Mar 2, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=b8a57b979a7c2069081ed0bf88a727b17d85ac96)
 
 # Pending Patches
 
@@ -48,7 +49,12 @@ The following patches have been submitted to the Linux community and are awaitin
 - alpha/perf: Clean up stale comments referencing old hw_perf_* APIs (submitted Feb 24, 2026)
 
 ### Submitted by Kexin Sun (Agent generated patches)
-- mac80211: update outdated comment (submitted Feb 24, 2026)
 - x86/irq: update outdated comment (submitted Feb 24, 2026)
 - x86/microcode/amd: update outdated comment (submitted Feb 24, 2026)
 - KVM: MIPS/LoongArch: Fix typo in pfn_to_pfn_prot comments (submitted Feb 24, 2026)
+- qlcnic: update outdated comment (submitted Mar 11, 2026)
+- drm/i915/gem: update outdated comment (submitted Mar 11, 2026)
+- bus/ti-sysc: update outdated comment (submitted Mar 11, 2026)
+- netlink: update outdated comment (submitted Mar 11, 2026)
+- sunvdc: update outdated comment (submitted Mar 11, 2026)
+- kasan: update outdated comment (submitted Mar 11, 2026)
