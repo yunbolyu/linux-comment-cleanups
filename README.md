@@ -35,6 +35,9 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 5. x86/xen: update outdated comment (accepted Mar 3, 2026)
 6. xfrm: update outdated comment (accepted Mar 2, 2026)
 7. [wifi: mac80211: update outdated comment (merged into next branch on Mar 2, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=b8a57b979a7c2069081ed0bf88a727b17d85ac96)
+8. [kasan: update outdated comment (added to mm-unstable branch on Mar 13, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/akpm/mm.git/commit/?h=mm-unstable)
+9. [qlcnic: update outdated comment (merged into net-next branch on Mar 12, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=886d56099d94)
+10. [netlink: update outdated comment (merged into net-next branch on Mar 12, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/commit/?id=8f921f610054)
 
 # Pending Patches
 
@@ -52,9 +55,6 @@ The following patches have been submitted to the Linux community and are awaitin
 - x86/irq: update outdated comment (submitted Feb 24, 2026)
 - x86/microcode/amd: update outdated comment (submitted Feb 24, 2026)
 - KVM: MIPS/LoongArch: Fix typo in pfn_to_pfn_prot comments (submitted Feb 24, 2026)
-- qlcnic: update outdated comment (submitted Mar 11, 2026)
 - drm/i915/gem: update outdated comment (submitted Mar 11, 2026)
 - bus/ti-sysc: update outdated comment (submitted Mar 11, 2026)
-- netlink: update outdated comment (submitted Mar 11, 2026)
 - sunvdc: update outdated comment (submitted Mar 11, 2026)
-- kasan: update outdated comment (submitted Mar 11, 2026)
