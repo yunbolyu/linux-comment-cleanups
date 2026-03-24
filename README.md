@@ -42,6 +42,7 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 12. [RDMA/uverbs: update outdated reference to remove_commit_idr_uobject() (applied to rdma tree on Mar 23, 2026)](https://git.kernel.org/rdma/rdma/c/3909d195fe68eb)
 13. [ASoC: generic: update outdated comment for removed soc_bind_dai_link() (applied to sound tree on Mar 24, 2026)](https://git.kernel.org/broonie/sound/c/d57fe7b02072)
 14. [spi: pl022: update outdated references to pump_transfers() (applied to spi tree on Mar 24, 2026)](https://git.kernel.org/broonie/spi/c/a37fb5166be9)
+15. [RDMA: remove outdated comments referencing hfi1_destroy_qp() (applied to rdma tree on Mar 24, 2026)](https://git.kernel.org/rdma/rdma/c/05eec2a60c7909)
 
 -  [net/ceph: update outdated comment (reviewed Feb 24, 2026)](https://lore.kernel.org/all/813085a960ca0fdff633236cbc0e5a6f3026b111.camel@ibm.com/)
 -  [x86/xen: update outdated comment (reviewed Mar 3, 2026)](https://lore.kernel.org/all/ce7f4fce-644a-48e1-9ac2-e426f2d1d42e@suse.com/)
@@ -100,4 +101,3 @@ The following patches have been submitted to the Linux community and are awaitin
 - kgdb: update outdated references to kgdb_wait() (submitted Mar 21, 2026)
 - spi: pxa2xx: update outdated reference to pump_transfers() (submitted Mar 21, 2026)
 - tty: atmel_serial: update outdated reference to atmel_tasklet_func() (submitted Mar 21, 2026)
-- RDMA: update outdated references to hfi1_destroy_qp() (submitted Mar 21, 2026)
