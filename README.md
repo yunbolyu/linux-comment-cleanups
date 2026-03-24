@@ -52,6 +52,8 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 -  [drivers/base/memory: fix stale reference to memory_block_add_nid() (reviewed Mar 23, 2026)](https://lore.kernel.org/all/a691d42b-f4a2-4f4a-8284-4dc537c04285@linux.ibm.com/)
 -  [mm: update outdated comments for removed scan_swap_map_slots() (acked Mar 23, 2026)](https://lore.kernel.org/all/f5b5758f-d874-474e-9867-9982d3bb44a5@kernel.org/)
 -  [tcp: update outdated comment for removed _decode_session6() (reviewed Mar 24, 2026)](https://lore.kernel.org/all/CANn89i+6u4QS4CZjky2Dh3m9qN=AgraNf0M-qB0DXsem0Gvfkg@mail.gmail.com/)
+-  [drm/amd/display: update outdated comments for renamed vblank_control_worker() (applied Mar 24, 2026)](https://lore.kernel.org/all/CADnq5_PATAoqfG9NMTB-dGxs0V+t6PA=jVvo=OkUDyNbqca3SQ@mail.gmail.com/)
+-  [drm/amdgpu: update outdated comment for renamed amdgpu_fence_driver_init() (applied Mar 24, 2026)](https://lore.kernel.org/all/CADnq5_PO_Ns7=48ZOKa+08gwO038BzJm8K_KqE1Zz7XTa+M5uw@mail.gmail.com/)
 
 # Pending Patches
 
