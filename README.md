@@ -43,13 +43,14 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 13. [ASoC: generic: update outdated comment for removed soc_bind_dai_link() (applied to sound tree on Mar 24, 2026)](https://git.kernel.org/broonie/sound/c/d57fe7b02072)
 14. [spi: pl022: update outdated references to pump_transfers() (applied to spi tree on Mar 24, 2026)](https://git.kernel.org/broonie/spi/c/a37fb5166be9)
 15. [RDMA: remove outdated comments referencing hfi1_destroy_qp() (applied to rdma tree on Mar 24, 2026)](https://git.kernel.org/rdma/rdma/c/05eec2a60c7909)
+16. [hv_sock: update outdated comment for renamed vsock_stream_recvmsg() (merged into net-next on Mar 24, 2026)](https://git.kernel.org/netdev/net-next/c/88c07dff9f6d)
+17. [net: phy: update outdated comment for removed phy_package_read/write() (merged into net-next on Mar 24, 2026)](https://git.kernel.org/netdev/net-next/c/a4b908c89d88)
 
 -  [net/ceph: update outdated comment (reviewed Feb 24, 2026)](https://lore.kernel.org/all/813085a960ca0fdff633236cbc0e5a6f3026b111.camel@ibm.com/)
 -  [x86/xen: update outdated comment (reviewed Mar 3, 2026)](https://lore.kernel.org/all/ce7f4fce-644a-48e1-9ac2-e426f2d1d42e@suse.com/)
 -  [bpf: update outdated comment for refactored btf_check_kfunc_arg_match() (acked Mar 21, 2026)](https://lore.kernel.org/all/adaa6a78-6a30-47d0-9aeb-c4a2e844cd8a@linux.dev/)
 -  [drivers/base/memory: fix stale reference to memory_block_add_nid() (reviewed Mar 23, 2026)](https://lore.kernel.org/all/a691d42b-f4a2-4f4a-8284-4dc537c04285@linux.ibm.com/)
 -  [mm: update outdated comments for removed scan_swap_map_slots() (acked Mar 23, 2026)](https://lore.kernel.org/all/f5b5758f-d874-474e-9867-9982d3bb44a5@kernel.org/)
--  [hv_sock: update outdated comment for renamed vsock_stream_recvmsg() (reviewed Mar 23, 2026)](https://lore.kernel.org/all/20260323152617.GA112574@horms.kernel.org/)
 -  [tcp: update outdated comment for removed _decode_session6() (reviewed Mar 24, 2026)](https://lore.kernel.org/all/CANn89i+6u4QS4CZjky2Dh3m9qN=AgraNf0M-qB0DXsem0Gvfkg@mail.gmail.com/)
 
 # Pending Patches
@@ -74,8 +75,6 @@ The following patches have been submitted to the Linux community and are awaitin
 - bus/ti-sysc: update outdated comment (submitted Mar 11, 2026)
 - sunvdc: update outdated comment (submitted Mar 11, 2026)
 - perf/core: update outdated comment for refactored ctx_flexible_sched_in() (submitted Mar 19, 2026)
-- net: phy: update outdated comment for removed phy_package_read/write() (submitted Mar 20, 2026)
-- hv_sock: update outdated comment for renamed vsock_stream_recvmsg() (submitted Mar 20, 2026)
 - usb: gadget: udc: update outdated comment for renamed usb_gadget_udc_start() (submitted Mar 20, 2026)
 - drm/sysfs: update outdated comment for renamed drm_sysfs_connector_status_event() (submitted Mar 20, 2026)
 - signal: update outdated comment for removed freezable_schedule() (submitted Mar 20, 2026)
