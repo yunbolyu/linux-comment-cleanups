@@ -40,11 +40,16 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 10. [mm: update outdated comments for removed scan_swap_map_slots() (added to mm-new branch on Mar 22, 2026)](https://lore.kernel.org/mm-commits/20260321175701.65F16C2BCAF@smtp.kernel.org/)
 11. [drivers/base/memory: fix stale reference to memory_block_add_nid() (added to mm-new branch on Mar 22, 2026)](https://lore.kernel.org/mm-commits/20260322002124.5A6DCC19421@smtp.kernel.org/)
 12. [RDMA/uverbs: update outdated reference to remove_commit_idr_uobject() (applied to rdma tree on Mar 23, 2026)](https://git.kernel.org/rdma/rdma/c/3909d195fe68eb)
+13. [ASoC: generic: update outdated comment for removed soc_bind_dai_link() (applied to sound tree on Mar 24, 2026)](https://git.kernel.org/broonie/sound/c/d57fe7b02072)
+14. [spi: pl022: update outdated references to pump_transfers() (applied to spi tree on Mar 24, 2026)](https://git.kernel.org/broonie/spi/c/a37fb5166be9)
 
 -  [net/ceph: update outdated comment (reviewed Feb 24, 2026)](https://lore.kernel.org/all/813085a960ca0fdff633236cbc0e5a6f3026b111.camel@ibm.com/)
 -  [x86/xen: update outdated comment (reviewed Mar 3, 2026)](https://lore.kernel.org/all/ce7f4fce-644a-48e1-9ac2-e426f2d1d42e@suse.com/)
 -  [bpf: update outdated comment for refactored btf_check_kfunc_arg_match() (acked Mar 21, 2026)](https://lore.kernel.org/all/adaa6a78-6a30-47d0-9aeb-c4a2e844cd8a@linux.dev/)
--  [ASoC: generic: update outdated comment for removed soc_bind_dai_link() (acked Mar 23, 2026)](https://lore.kernel.org/all/87jz7cwmvd.wl-kuninori.morimoto.gx@renesas.com/)
+-  [drivers/base/memory: fix stale reference to memory_block_add_nid() (reviewed Mar 23, 2026)](https://lore.kernel.org/all/a691d42b-f4a2-4f4a-8284-4dc537c04285@linux.ibm.com/)
+-  [mm: update outdated comments for removed scan_swap_map_slots() (acked Mar 23, 2026)](https://lore.kernel.org/all/f5b5758f-d874-474e-9867-9982d3bb44a5@kernel.org/)
+-  [hv_sock: update outdated comment for renamed vsock_stream_recvmsg() (reviewed Mar 23, 2026)](https://lore.kernel.org/all/20260323152617.GA112574@horms.kernel.org/)
+-  [tcp: update outdated comment for removed _decode_session6() (reviewed Mar 24, 2026)](https://lore.kernel.org/all/CANn89i+6u4QS4CZjky2Dh3m9qN=AgraNf0M-qB0DXsem0Gvfkg@mail.gmail.com/)
 
 # Pending Patches
 
@@ -93,7 +98,6 @@ The following patches have been submitted to the Linux community and are awaitin
 - sh: update outdated reference to init_bootmem() (submitted Mar 21, 2026)
 - sparc32: remove deadwood swift_flush_tlb_page() debug code (submitted Mar 21, 2026)
 - kgdb: update outdated references to kgdb_wait() (submitted Mar 21, 2026)
-- spi: pl022: update outdated references to pump_transfers() (submitted Mar 21, 2026)
 - spi: pxa2xx: update outdated reference to pump_transfers() (submitted Mar 21, 2026)
 - tty: atmel_serial: update outdated reference to atmel_tasklet_func() (submitted Mar 21, 2026)
 - RDMA: update outdated references to hfi1_destroy_qp() (submitted Mar 21, 2026)
