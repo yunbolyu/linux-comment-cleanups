@@ -45,10 +45,10 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 15. [RDMA: remove outdated comments referencing hfi1_destroy_qp() (applied to rdma tree on Mar 24, 2026)](https://git.kernel.org/rdma/rdma/c/05eec2a60c7909)
 16. [hv_sock: update outdated comment for renamed vsock_stream_recvmsg() (merged into net-next on Mar 24, 2026)](https://git.kernel.org/netdev/net-next/c/88c07dff9f6d)
 17. [net: phy: update outdated comment for removed phy_package_read/write() (merged into net-next on Mar 24, 2026)](https://git.kernel.org/netdev/net-next/c/a4b908c89d88)
+18. [bpf: update outdated comment for refactored btf_check_kfunc_arg_match() (applied to bpf-next on Mar 25, 2026)](https://git.kernel.org/bpf/bpf-next/c/70b5f3f7822a)
 
 -  [net/ceph: update outdated comment (reviewed Feb 24, 2026)](https://lore.kernel.org/all/813085a960ca0fdff633236cbc0e5a6f3026b111.camel@ibm.com/)
 -  [x86/xen: update outdated comment (reviewed Mar 3, 2026)](https://lore.kernel.org/all/ce7f4fce-644a-48e1-9ac2-e426f2d1d42e@suse.com/)
--  [bpf: update outdated comment for refactored btf_check_kfunc_arg_match() (acked Mar 21, 2026)](https://lore.kernel.org/all/adaa6a78-6a30-47d0-9aeb-c4a2e844cd8a@linux.dev/)
 -  [drivers/base/memory: fix stale reference to memory_block_add_nid() (reviewed Mar 23, 2026)](https://lore.kernel.org/all/a691d42b-f4a2-4f4a-8284-4dc537c04285@linux.ibm.com/)
 -  [mm: update outdated comments for removed scan_swap_map_slots() (acked Mar 23, 2026)](https://lore.kernel.org/all/f5b5758f-d874-474e-9867-9982d3bb44a5@kernel.org/)
 -  [tcp: update outdated comment for removed _decode_session6() (reviewed Mar 24, 2026)](https://lore.kernel.org/all/CANn89i+6u4QS4CZjky2Dh3m9qN=AgraNf0M-qB0DXsem0Gvfkg@mail.gmail.com/)
