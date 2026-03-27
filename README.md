@@ -57,6 +57,7 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 -  [iommufd: update outdated comment for renamed iommufd_hw_pagetable_alloc() (applied Mar 25, 2026)](https://lore.kernel.org/all/)
 -  [drm/amd/display: update outdated comments for renamed vblank_control_worker() (applied Mar 24, 2026)](https://lore.kernel.org/all/CADnq5_PATAoqfG9NMTB-dGxs0V+t6PA=jVvo=OkUDyNbqca3SQ@mail.gmail.com/)
 -  [drm/amdgpu: update outdated comment for renamed amdgpu_fence_driver_init() (applied Mar 24, 2026)](https://lore.kernel.org/all/CADnq5_PO_Ns7=48ZOKa+08gwO038BzJm8K_KqE1Zz7XTa+M5uw@mail.gmail.com/)
+-  [mm: vmalloc: update outdated comment for renamed vread() (acked Mar 27, 2026)](https://lore.kernel.org/all/)
 
 # Pending Patches
 
