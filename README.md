@@ -48,6 +48,8 @@ The accepted patches are collected from [net-next](https://git.kernel.org/pub/sc
 18. [bpf: update outdated comment for refactored btf_check_kfunc_arg_match() (applied to bpf-next on Mar 25, 2026)](https://git.kernel.org/bpf/bpf-next/c/70b5f3f7822a)
 19. [spi: pxa2xx: update outdated reference to pump_transfers() (applied to spi tree on Mar 26, 2026)](https://git.kernel.org/broonie/spi/c/762a3847a05c)
 20. [ASoC: update outdated comments for removed snd_soc_new_pcms() (applied to sound tree on Mar 26, 2026)](https://git.kernel.org/broonie/sound/c/3e839947b842)
+21. [usb: gadget: udc: update outdated comment for renamed usb_gadget_udc_start() (added to usb-testing on Mar 30, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/gregkh/usb.git/commit/?id=091ef6f503f4)
+22. [tty: atmel_serial: update outdated reference to atmel_tasklet_func() (added to tty-testing on Mar 30, 2026)](https://git.kernel.org/pub/scm/linux/kernel/git/gregkh/tty.git/commit/?id=fdb19f4ede3b)
 
 -  [net/ceph: update outdated comment (reviewed Feb 24, 2026)](https://lore.kernel.org/all/813085a960ca0fdff633236cbc0e5a6f3026b111.camel@ibm.com/)
 -  [x86/xen: update outdated comment (reviewed Mar 3, 2026)](https://lore.kernel.org/all/ce7f4fce-644a-48e1-9ac2-e426f2d1d42e@suse.com/)
@@ -81,7 +83,6 @@ The following patches have been submitted to the Linux community and are awaitin
 - bus/ti-sysc: update outdated comment (submitted Mar 11, 2026)
 - sunvdc: update outdated comment (submitted Mar 11, 2026)
 - perf/core: update outdated comment for refactored ctx_flexible_sched_in() (submitted Mar 19, 2026)
-- usb: gadget: udc: update outdated comment for renamed usb_gadget_udc_start() (submitted Mar 20, 2026)
 - drm/sysfs: update outdated comment for renamed drm_sysfs_connector_status_event() (submitted Mar 20, 2026)
 - signal: update outdated comment for removed freezable_schedule() (submitted Mar 20, 2026)
 - x86/mce: update outdated comment for refactored ex_has_fault_handler() (submitted Mar 20, 2026)
